@@ -1,6 +1,6 @@
-## Hey!, I'm Adri,
+## Hey, I'm Adri!
 
-### A forward deployed engineer based in Madrid.
+### Forward Deployed Engineer based in Madrid
 
 I started in frontend with Angular and TypeScript, and over time picked up pretty much everything else. Today I work across the stack: Go services, legacy migrations, and the Kubernetes and observability side of keeping things healthy in production.
 
